@@ -1,0 +1,136 @@
+
+.verify-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  background: #f8fafc;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.verify-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 38px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 5px 25px rgba(15, 23, 42, 0.05);
+}
+
+.verify-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 22px;
+  border-radius: 12px;
+  background: #eef2ff;
+  color: #4f46e5;
+  font-size: 27px;
+}
+
+.verify-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.verify-heading h1 {
+  margin: 0 0 12px;
+  color: #0f172a;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.verify-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.verify-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 21px;
+}
+
+.verify-group label {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.verify-group input {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  background: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.verify-group input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.verify-group small {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.verify-btn {
+  width: 100%;
+  height: 48px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 8px;
+  background: #4f46e5;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .2s;
+}
+
+.verify-btn:hover {
+  background: #4338ca;
+}
+
+.verify-btn:disabled {
+  opacity: .65;
+  cursor: not-allowed;
+}
+
+.verify-error {
+  margin-bottom: 14px;
+  color: #dc2626;
+  font-size: 13px;
+}
+
+.verify-footer {
+  margin-top: 23px;
+  padding-top: 18px;
+  border-top: 1px solid #e2e8f0;
+  color: #64748b;
+  text-align: center;
+  font-size: 12px;
+}
+
+@media (max-width: 480px) {
+  .verify-card {
+    padding: 27px 22px;
+  }
+
+  .verify-heading h1 {
+    font-size: 24px;
+  }
+}
